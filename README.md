@@ -2,7 +2,7 @@
 
 Independent developer working on AI evaluation, reproducible software engineering, and offline-first tools.
 
-[Research notebook](https://kalonixreal.github.io/grammar-engine/) · [Evaluation protocol](https://github.com/KalonixReal/grammar-engine/blob/main/research/protocol.md)
+[Research notebook](https://kalonixreal.github.io/VerifierLab/) · [Evaluation protocol](https://github.com/KalonixReal/grammar-engine/blob/main/research/protocol.md)
 
 ## Current research
 
