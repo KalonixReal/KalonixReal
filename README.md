@@ -1,14 +1,19 @@
-# Kalonix
+# VerifierLab
 
-Independent developer exploring compact, offline-first software and evidence-driven AI engineering.
+Independent developer working on AI evaluation, reproducible software engineering, and offline-first tools.
 
-## Current research
+[Research notebook](https://kalonixreal.github.io/VerifierLab/) · [Evaluation protocol](https://github.com/KalonixReal/VerifierLab/blob/main/docs/protocol.md)
 
-**[VerifierLab](https://github.com/KalonixReal/VerifierLab)** — a proposed reproducible study of grammar correction under strict size, latency and false-alert constraints. [Research website](https://kalonixreal.github.io/VerifierLab/).
+## Selected work
 
-## Existing projects
+| Project | Focus |
+| --- | --- |
+| [VerifierLab](https://github.com/KalonixReal/VerifierLab) | Experimental methods and evaluation fixtures for agent-assisted engineering. |
+| [Grammar engine research archive](https://github.com/KalonixReal/randomfiles) | Offline grammar correction, model experiments, source and benchmark records. [Release](https://github.com/KalonixReal/randomfiles/releases/tag/v9.7.5-bundle). |
+| [NZOI Enhanced](https://github.com/KalonixReal/nzoi-enhanced) | Browser-based programming editor with linting, execution and local editing features. |
 
-- [Grammar engine and release archive](https://github.com/KalonixReal/randomfiles) — offline language tooling, evaluation records and model experiments.
-- [NZOI Enhanced](https://github.com/KalonixReal/nzoi-enhanced) — browser-based programming editor enhancements.
+## Current question
 
-VerifierLab is a personal research initiative. Reported project metrics are distinguished from independently verified results and prospective targets.
+Can an engineering agent improve external grammar-correction performance without sacrificing offline operation, latency, package size or correctness on clean text? The study starts from the existing grammar engine's documented results. The proposed evaluation uses external benchmarks, a frozen holdout, and transparent reporting of unsuccessful experiments.
+
+VerifierLab is a personal research project. The published protocol and development fixture are available for review; no frontier-model results are claimed.
