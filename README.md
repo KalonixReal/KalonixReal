@@ -2,18 +2,15 @@
 
 Independent developer working on AI evaluation, reproducible software engineering, and offline-first tools.
 
-[Research notebook](https://kalonixreal.github.io/VerifierLab/) · [Evaluation protocol](https://github.com/KalonixReal/VerifierLab/blob/main/docs/protocol.md)
+[Research notebook](https://kalonixreal.github.io/grammar-engine/) · [Evaluation protocol](https://github.com/KalonixReal/grammar-engine/blob/main/research/protocol.md)
 
 ## Selected work
 
 | Project | Focus |
 | --- | --- |
-| [VerifierLab](https://github.com/KalonixReal/VerifierLab) | Experimental methods and evaluation fixtures for agent-assisted engineering. |
-| [Grammar engine research archive](https://github.com/KalonixReal/randomfiles) | Offline grammar correction, model experiments, source and benchmark records. [Release](https://github.com/KalonixReal/randomfiles/releases/tag/v9.7.5-bundle). |
-| [NZOI Enhanced](https://github.com/KalonixReal/nzoi-enhanced) | Browser-based programming editor with linting, execution and local editing features. |
+| [Grammar Engine](https://github.com/KalonixReal/grammar-engine) | Offline grammar correction, model experiments, benchmark records and a prospective agent-assisted improvement study. [Latest release](https://github.com/KalonixReal/grammar-engine/releases/tag/v9.7.5-bundle). |
+| [NZOI Enhanced](https://github.com/KalonixReal/nzoi-enhanced) | Browser-based editor with linting, execution and local editing features. |
+| [SceneStudy](https://github.com/KalonixReal/scenestudy) | Structured educational content, interactive study exercises and progress tracking. |
+| [Capman](https://github.com/KalonixReal/capman) | Upstream-derived ChromeOS package management and compatibility work. |
 
-## Current question
-
-Can an engineering agent improve external grammar-correction performance without sacrificing offline operation, latency, package size or correctness on clean text? The study starts from the existing grammar engine's documented results. The proposed evaluation uses external benchmarks, a frozen holdout, and transparent reporting of unsuccessful experiments.
-
-VerifierLab is a personal research project. The published protocol and development fixture are available for review; no frontier-model results are claimed.
+The research investigates techniques for improving measurable engineering outcomes under fixed correctness, latency and size constraints. VerifierLab is a personal research initiative, not an affiliated institution.
