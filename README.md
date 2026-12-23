@@ -1,16 +1,14 @@
-## Hi there 👋
+# Kalonix
 
-<!--
-**KalonixReal/KalonixReal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent developer exploring compact, offline-first software and evidence-driven AI engineering.
 
-Here are some ideas to get you started:
+## Current research
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[VerifierLab](https://github.com/KalonixReal/VerifierLab)** — a proposed reproducible study of grammar correction under strict size, latency and false-alert constraints. [Research website](https://kalonixreal.github.io/VerifierLab/).
+
+## Existing projects
+
+- [Grammar engine and release archive](https://github.com/KalonixReal/randomfiles) — offline language tooling, evaluation records and model experiments.
+- [NZOI Enhanced](https://github.com/KalonixReal/nzoi-enhanced) — browser-based programming editor enhancements.
+
+VerifierLab is a personal research initiative. Reported project metrics are distinguished from independently verified results and prospective targets.
